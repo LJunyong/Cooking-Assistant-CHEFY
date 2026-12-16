@@ -1,4 +1,4 @@
-### ffmpeg  > 환경변수 path에 bin 경로 추가.
+### ffmpeg  >> 환경변수 path에 bin 경로 추가.
 
 CHEFY_AI는 요리가이드 앱 CHEFY의 인공지능 도우미입니다.  
 CHEFY_AI를 통해 요리 중 급한 질문이 있거나 검색할 시간이 없는 상황을 해결해보세요.  
